@@ -48,8 +48,7 @@ astroguide/
 - Calculadora de distancia entre órbitas (km y UA)
 
 ## Enlace de la Pagina Web Final
-1. Enlaced de la Pagina Web Fina-Astro-Guide:(astroguide.site.je).
-
+1. Enlaced de la Pagina Web Final Astro-Guide: astroguide.site.je "Copiar el enlace y copiar en el navegador".
 
 ## Autor
  Glen O. Fuentes – Proyecto educativo
