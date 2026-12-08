@@ -1,5 +1,8 @@
 # Astro Guide: Explora el Sistema Solar
 
+## Que es Astro Guide
+Astro Guide es una aplicación web Full-Stack educativa e interactiva centrada en la exploración y gestión de información científica sobre los cuerpos celestes del Sistema Solar. Desarrollada bajo una arquitectura cliente-servidor con PHP y MySQL y desplegada públicamente en InfinityFree, la plataforma integra un catálogo público responsivo (index.php) con íconos planetarios diseñados íntegramente mediante reglas visuales en CSS3, un motor de búsqueda y filtrado por categoría, y vistas individuales detalladas (planeta.php) con métricas físicas, datos orbitales y curiosidades astronómicas. Asimismo, incorpora un sistema de registro y autenticación segura de usuarios (register.php, login.php, logout.php) conectado de forma centralizada mediante db.php, que habilita un panel administrativo protegido (admin.php) para realizar operaciones CRUD completas (crear, leer, actualizar y eliminar registros) sobre las tablas relacionales users y planets.
+
 ## Descripción
 Aplicación web completa para explorar los planetas del sistema solar. Incluye:
 
@@ -11,35 +14,8 @@ Aplicación web completa para explorar los planetas del sistema solar. Incluye:
 ## Tecnologías
 - **Frontend:** HTML5, CSS3, JavaScript (vanilla)
 - **Backend:** PHP 8 con PDO
-- **Base de datos:** MySQL / MariaDB
+- **Base de datos:** MySQL 
 - **Hosting:** InfinityFree
-
-## Requisitos
-- PHP 8.0 o superior
-- MySQL o MariaDB
-- Un servidor local como [XAMPP](https://www.apachefriends.org/) (recomendado para principiantes) o un hosting con PHP
-
-## Instalación
-1. Clona o descarga el proyecto:
-   ```bash
-   git clone <url-del-repositorio>
-   ```
-2. Copia la carpeta del proyecto dentro de `htdocs` de XAMPP (por ejemplo `C:\xampp\htdocs\astroguide`).
-3. Abre **phpMyAdmin** (`http://localhost/phpmyadmin`), crea una base de datos llamada `astroguide` e importa el archivo `database.sql`.
-4. Configura la conexión en `db.php` con los datos de tu base de datos:
-   ```php
-   $db_host = "localhost";
-   $db_name = "astroguide";
-   $db_user = "root";
-   $db_pass = "";
-   ```
-   > ⚠️ No subas tus credenciales reales a GitHub.
-
-## Ejecución
-1. Inicia **Apache** y **MySQL** desde el panel de XAMPP.
-2. Abre en el navegador: `http://localhost/astroguide/login.php`
-3. Inicia sesión con el usuario por defecto o crea una cuenta en `register.php`.
-4. Entra a `admin.php` para agregar los planetas (CRUD).
 
 ## Estructura del Proyecto
 ```
@@ -71,12 +47,9 @@ astroguide/
 - Búsqueda y filtros en tiempo real
 - Calculadora de distancia entre órbitas (km y UA)
 
-## Despliegue (InfinityFree)
-1. Crea una cuenta y un sitio en [InfinityFree](https://www.infinityfree.com/).
-2. Crea una base de datos MySQL desde el panel y anota host, nombre, usuario y contraseña.
-3. Importa `database.sql` desde phpMyAdmin.
-4. Sube todos los archivos del proyecto a la carpeta `htdocs` mediante el administrador de archivos o FTP.
-5. Actualiza `db.php` con las credenciales del hosting.
+## Enlace de la Pagina Web Final
+1. Enlaced de la Pagina Web Final [InfinityFree](astroguide.site.je).
+
 
 ## Autor
- – Proyecto educativo
+ Glen O. Fuentes – Proyecto educativo
